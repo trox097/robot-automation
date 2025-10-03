@@ -1,0 +1,5 @@
+robotframework==7.3.2
+robotframework-seleniumlibrary==6.7.1
+selenium==4.36.0
+python-dotenv==1.1.1
+webdriver-manager==4.0.2

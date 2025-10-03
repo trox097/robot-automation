@@ -1,0 +1,7 @@
+# Robot Framework configuration file
+# Run with: robot --argumentfile robot.yaml tests/
+
+--outputdir=results
+--loglevel=INFO
+--consolecolors=on
+--timestampoutputs
